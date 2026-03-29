@@ -1,0 +1,14 @@
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+*.pyd
+*.pt
+*.h5ad
+.env
+.venv/
+venv/
+runs/
+cvae_run/

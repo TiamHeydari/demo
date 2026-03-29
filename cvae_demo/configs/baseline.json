@@ -1,0 +1,23 @@
+{
+  "seed": 0,
+  "adata_path": "../adata_subset_B_NK_CD4_13cytokines_magic.h5ad",
+  "cell_type_key": "cell_type",
+  "cytokine_key": "cytokine",
+  "use_layer": null,
+  "use_hvg_only": true,
+  "max_cells": 90000,
+  "batch_size": 1024,
+  "epochs": 150,
+  "lr": 0.001,
+  "weight_decay": 0.00001,
+  "beta": 0.7,
+  "beta_schedule": "linear",
+  "beta_start": 0.0,
+  "beta_warmup_frac": 0.3,
+  "z_dim": 64,
+  "enc_hidden": [1024, 512],
+  "dec_hidden": [512, 1024],
+  "dropout": 0.1,
+  "val_fraction": 0.1,
+  "output_dir": "runs/baseline"
+}
